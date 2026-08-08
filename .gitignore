@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+
+# Print-resolution portfolio originals (20–60 MB each).
+# Web-optimized copies are served from media/web/ and ARE tracked.
+media/portfolio-*/*.jpg
