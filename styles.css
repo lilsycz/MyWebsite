@@ -803,6 +803,28 @@ body {
 .skill-name { font-size: 14px; color: var(--green-accent); opacity: 0.75; }
 .skill-bar-bg { width: 80px; height: 1.5px; background: #1e1e1e; border-radius: 1px; }
 .skill-bar-fg { height: 1.5px; background: var(--green-accent); border-radius: 1px; opacity: 0.55; }
+/* skill proficiency levels (moved from inline style="width:N%") */
+.skill-bar-fg.p48  { width: 48%; }
+.skill-bar-fg.p50  { width: 50%; }
+.skill-bar-fg.p55  { width: 55%; }
+.skill-bar-fg.p60  { width: 60%; }
+.skill-bar-fg.p62  { width: 62%; }
+.skill-bar-fg.p65  { width: 65%; }
+.skill-bar-fg.p68  { width: 68%; }
+.skill-bar-fg.p72  { width: 72%; }
+.skill-bar-fg.p75  { width: 75%; }
+.skill-bar-fg.p76  { width: 76%; }
+.skill-bar-fg.p78  { width: 78%; }
+.skill-bar-fg.p80  { width: 80%; }
+.skill-bar-fg.p82  { width: 82%; }
+.skill-bar-fg.p85  { width: 85%; }
+.skill-bar-fg.p90  { width: 90%; }
+.skill-bar-fg.p100 { width: 100%; }
+
+/* moved from inline styles */
+#projects { padding-top: 56px; }
+.no-border { border-bottom: none; }
+.about-left .sec-label { margin-bottom: 22px; }
 
 /* ── EDUCATION ── */
 .edu-item {
@@ -966,6 +988,7 @@ body {
     flex-direction: row;
     justify-content: flex-end;
     background: rgba(255,255,255,0.96);
+    -webkit-backdrop-filter: blur(10px);
     backdrop-filter: blur(10px);
     pointer-events: auto;
   }
@@ -1069,7 +1092,7 @@ body {
     max-width: none;
     width: min(100%, 420px);
     margin-left: auto;
-    margin-top: 8px;
+    margin-top: 18px;
   }
 
   .hero-copy-title {
