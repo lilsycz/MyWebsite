@@ -183,3 +183,25 @@ updatePosterNameContrast();
     });
   });
 })();
+
+// Mobile menu (hamburger)
+function toggleMenu() {
+  var sb = document.querySelector('.sidebar');
+  if (!sb) return;
+  var open = sb.classList.toggle('open');
+  var btn = sb.querySelector('.sidebar-toggle');
+  if (btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+
+document.addEventListener('DOMContentLoaded', function() {
+  // tapping a nav link (not the language buttons) closes the menu
+  document.querySelectorAll('.sidebar-nav a:not(.lang-btn)').forEach(function(a) {
+    a.addEventListener('click', function() {
+      var sb = document.querySelector('.sidebar');
+      if (!sb) return;
+      sb.classList.remove('open');
+      var btn = sb.querySelector('.sidebar-toggle');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+});

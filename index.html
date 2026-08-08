@@ -50,22 +50,27 @@
 <nav class="sidebar">
   <div class="sidebar-inner">
     <a class="sidebar-name" href="#top">JC</a>
-    <a class="sidebar-link active" href="#projects">Work</a>
-    <a class="sidebar-link" href="#experience">Experience</a>
-    <div class="sidebar-group">
-      <a class="sidebar-link" href="#about">About</a>
-      <ul class="sidebar-subnav" aria-label="About subsections">
-        <li class="sidebar-subitem"><a class="sidebar-sublink" href="#about">Skills</a></li>
-        <li class="sidebar-subitem"><a class="sidebar-sublink" href="#education">Education</a></li>
-        <li class="sidebar-subitem"><a class="sidebar-sublink" href="#publications">Publications</a></li>
-      </ul>
+    <button type="button" class="sidebar-toggle" aria-label="Menu" aria-expanded="false" aria-controls="sidebar-nav" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+    <div class="sidebar-nav" id="sidebar-nav">
+      <a class="sidebar-link active" href="#projects">Work</a>
+      <a class="sidebar-link" href="#experience">Experience</a>
+      <div class="sidebar-group">
+        <a class="sidebar-link" href="#about">About</a>
+        <ul class="sidebar-subnav" aria-label="About subsections">
+          <li class="sidebar-subitem"><a class="sidebar-sublink" href="#about">Skills</a></li>
+          <li class="sidebar-subitem"><a class="sidebar-sublink" href="#education">Education</a></li>
+          <li class="sidebar-subitem"><a class="sidebar-sublink" href="#publications">Publications</a></li>
+        </ul>
+      </div>
+      <a class="sidebar-link" href="#contact">Contact</a>
+      <span class="sidebar-lang">
+        <a class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</a> ·
+        <a class="lang-btn" data-lang="sv" onclick="setLang('sv')">SV</a> ·
+        <a class="lang-btn" data-lang="zh" onclick="setLang('zh')">ZH</a>
+      </span>
     </div>
-    <a class="sidebar-link" href="#contact">Contact</a>
-    <span class="sidebar-lang">
-      <a class="lang-btn active" data-lang="en" onclick="setLang('en')">EN</a> ·
-      <a class="lang-btn" data-lang="sv" onclick="setLang('sv')">SV</a> ·
-      <a class="lang-btn" data-lang="zh" onclick="setLang('zh')">ZH</a>
-    </span>
   </div>
 </nav>
 
