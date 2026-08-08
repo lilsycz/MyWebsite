@@ -94,7 +94,7 @@ body {
 }
 .poster-name-layer {
   position: fixed;
-  left: calc(var(--left-rail-w) - 3.2vw - 156px);
+  left: calc(var(--left-rail-w) - 3.2vw - 162px);
   bottom: 24px;
   font-size: clamp(58px, 7.4vw, 124px);
   line-height: 0.82;
