@@ -945,9 +945,14 @@ body {
   }
 
   .left-rail,
-  .poster-name,
-  #proj-preview {
+  .poster-name {
     display: none;
+  }
+
+  /* kill the hover-preview on touch (beats #proj-preview.visible specificity) */
+  #proj-preview,
+  #proj-preview.visible {
+    display: none !important;
   }
 
   .sidebar {
@@ -1048,11 +1053,13 @@ body {
   }
 
   .hero-image {
-    left: 50%;
-    top: auto;
-    bottom: 0;
+    left: auto;
+    right: 35px;
+    top: 50%;
+    bottom: auto;
     height: 72%;
     scale: 1;
+    transform: translateY(-50%);
     opacity: 0.9;
   }
 
@@ -1062,9 +1069,11 @@ body {
     left: auto;
     z-index: 1;
     max-width: none;
-    width: min(100%, 420px);
-    margin-left: auto;
-    margin-top: 48px;
+    width: 65%;
+    margin-left: 6%;
+    margin-right: auto;
+    margin-top: 80px;
+    text-align: left;
   }
 
   .hero-copy-title {
