@@ -1053,13 +1053,11 @@ body {
   }
 
   .hero-image {
-    left: auto;
-    right: 35px;
-    top: 50%;
-    bottom: auto;
+    left: 50%;
+    top: auto;
+    bottom: 0;
     height: 72%;
     scale: 1;
-    transform: translateY(-50%);
     opacity: 0.9;
   }
 
@@ -1069,11 +1067,9 @@ body {
     left: auto;
     z-index: 1;
     max-width: none;
-    width: 65%;
-    margin-left: 6%;
-    margin-right: auto;
-    margin-top: 80px;
-    text-align: left;
+    width: min(100%, 420px);
+    margin-left: auto;
+    margin-top: 8px;
   }
 
   .hero-copy-title {
