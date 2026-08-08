@@ -64,6 +64,13 @@ body {
   font-size: 11px;
   line-height: 1.7;
 }
+/* Chinese: CJK glyphs are already upright in vertical writing mode,
+   so the 180° flip (meant for Latin) would turn each character upside down. */
+:root[lang="zh"] .left-rail-kicker,
+:root[lang="zh"] .left-rail-sub {
+  transform: none;
+  text-transform: none;
+}
 
 .poster-name {
   position: fixed;
@@ -220,6 +227,13 @@ body {
   margin-top: 24px;
   font-family: 'DM Mono', monospace;
 }
+.lang-btn {
+  cursor: pointer;
+  color: rgba(17,17,17,0.38);
+  transition: color 0.15s;
+}
+.lang-btn:hover { color: rgba(17,17,17,0.7); }
+.lang-btn.active { color: var(--green-accent); }
 
 /* ── SECTIONS ── */
 .s-black { background: var(--black); padding: 64px 40px; }
