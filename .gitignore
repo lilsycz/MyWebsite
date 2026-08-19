@@ -4,3 +4,7 @@
 # Print-resolution portfolio originals (20–60 MB each).
 # Web-optimized copies are served from media/web/ and ARE tracked.
 media/portfolio-*/*.jpg
+
+# Raw video exports (100MB+, exceed GitHub's 100MB file limit).
+# Compressed copies are served from media/web/ and ARE tracked.
+media/*.mov

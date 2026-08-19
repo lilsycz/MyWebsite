@@ -50,6 +50,7 @@ window.I18N = {
     "Web Dev & Brand Design": "Webbutveckling & varumärkesdesign",
     "Web Dev & Brand Design - Refab Lab": "Webbutveckling & varumärkesdesign – Refab Lab",
     "Game: Swedish Match": "Spel: Swedish Match",
+    "Health Tracker": "Hälsospårare",
 
     // project categories
     "Parametric Design · 3D Print · Digital Fabrication": "Parametrisk design · 3D-print · Digital tillverkning",
@@ -66,13 +67,13 @@ window.I18N = {
     "Portfolio Pages · 6 Sheets · 2025": "Portföljsidor · 6 blad · 2025",
     "Portfolio Pages · 2 Sheets · 2024": "Portföljsidor · 2 blad · 2024",
     "Portfolio Pages · 2 Sheets · 2025": "Portföljsidor · 2 blad · 2025",
-    "p5.js / MediaPipe / JavaScript / Generative Visuals": "p5.js / MediaPipe / JavaScript / Generativ visualisering",
-    "JavaScript / Frontend · Interactive Game": "JavaScript / Frontend · Interaktivt spel",
+    "p5.js / MediaPipe / JavaScript / Generative Visuals · Apr 2026": "p5.js / MediaPipe / JavaScript / Generativ visualisering · apr 2026",
+    "JavaScript / Frontend · Interactive Game · Jun 2026": "JavaScript / Frontend · Interaktivt spel · jun 2026",
 
     // detail links
     "PLAY GAME ↗": "SPELA ↗",
     "Play Game ↗": "Spela ↗",
-    "In Progress": "Pågår",
+    "View on GitHub ↗": "Visa på GitHub ↗",
 
     // detail bullets — Hand Firework
     "01. REAL-TIME INTERACTIVE VISUAL SYSTEM": "01. REALTIDSINTERAKTIVT VISUELLT SYSTEM",
@@ -90,12 +91,8 @@ window.I18N = {
       "Byggde självständigt en komplett Shopify-e-handelsnärvaro från grunden, inklusive butiksuppsättning, produktsidesdesign, temaanpassning och köpflöde från början till slut, samt etablerade UI-riktlinjer för ett konsekvent visuellt uttryck över olika brytpunkter.",
     "Developed two custom booking calendars with intractive booking system, image previews and direct product links using Liquid and JavaScript.":
       "Utvecklade två anpassade bokningskalendrar med interaktivt bokningssystem, bildförhandsvisningar och direkta produktlänkar med Liquid och JavaScript.",
-    "Rebuilt information architecture and service entry flow, reducing the booking journey from 5 steps to 2, applying conversion thinking and UX logic to measurably improve user behavior.":
-      "Byggde om informationsarkitekturen och tjänstens ingångsflöde och minskade bokningsresan från 5 steg till 2, med konverteringstänk och UX-logik för att mätbart förbättra användarbeteendet.",
     "Implemented tag-based access control to display different page layouts and content to different customer groups. Restructured website content and information architecture with SEO foundations to improve organic visibility.":
       "Implementerade taggbaserad åtkomstkontroll för att visa olika sidlayouter och innehåll för olika kundgrupper. Omstrukturerade webbplatsens innehåll och informationsarkitektur med SEO-grund för att förbättra den organiska synligheten.",
-    "Built complete visual identity system: typography, color palette, layout rules, and UI guidelines ensuring consistent brand expression across all touchpoints.":
-      "Byggde ett komplett visuellt identitetssystem: typografi, färgpalett, layoutregler och UI-riktlinjer som säkerställer ett konsekvent varumärkesuttryck i alla kontaktpunkter.",
 
     // detail bullets — TreeHouse
     "A rapid test assignment completed in full within 72 hours — from initial concept design through parametric digital modelling (Grasshopper / Rhino), 3D-printed model assembly, and final video production.":
@@ -110,6 +107,14 @@ window.I18N = {
     // detail bullets — Swedish Match
     "A browser-based matching game built as a playful frontend experiment.":
       "Ett webbläsarbaserat matchningsspel byggt som ett lekfullt frontend-experiment.",
+
+    // detail bullets — Health Tracker
+    "Built a personal health-tracking PWA supporting daily workout logging (strength / cardio), meal and nutrition tracking with automatic calculation, and weight and body-composition tracking.":
+      "Byggde en personlig hälsospårnings-PWA med daglig träningsloggning (styrketräning / kondition), måltids- och näringsspårning med automatisk beräkning samt vikt- och kroppssammansättningsspårning.",
+    "Synced data in real time to the cloud via the Google Sheets API, using Google Apps Script as a lightweight serverless backend.":
+      "Synkroniserade data i realtid till molnet via Google Sheets API, med Google Apps Script som en lättviktig serverlös backend.",
+    "Implemented automatic daily reset at midnight, localStorage persistence, and full offline support through a Service Worker, with continuous deployment via GitHub Actions.":
+      "Implementerade automatisk återställning vid midnatt varje dag, persistens via localStorage och fullständigt offlinestöd genom en Service Worker, med kontinuerlig driftsättning via GitHub Actions.",
 
     // experience — roles
     "Web & Brand Designer": "Webb- & varumärkesdesigner",
@@ -218,6 +223,7 @@ window.I18N = {
     "Web Dev & Brand Design": "网页开发与品牌设计",
     "Web Dev & Brand Design - Refab Lab": "网页开发与品牌设计 - Refab Lab",
     "Game: Swedish Match": "游戏：瑞典配对",
+    "Health Tracker": "健康追踪器",
 
     // project categories
     "Parametric Design · 3D Print · Digital Fabrication": "参数化设计 · 3D 打印 · 数字建造",
@@ -234,13 +240,13 @@ window.I18N = {
     "Portfolio Pages · 6 Sheets · 2025": "作品集页面 · 6 页 · 2025",
     "Portfolio Pages · 2 Sheets · 2024": "作品集页面 · 2 页 · 2024",
     "Portfolio Pages · 2 Sheets · 2025": "作品集页面 · 2 页 · 2025",
-    "p5.js / MediaPipe / JavaScript / Generative Visuals": "p5.js / MediaPipe / JavaScript / 生成式视觉",
-    "JavaScript / Frontend · Interactive Game": "JavaScript / 前端 · 互动游戏",
+    "p5.js / MediaPipe / JavaScript / Generative Visuals · Apr 2026": "p5.js / MediaPipe / JavaScript / 生成式视觉 · 2026年4月",
+    "JavaScript / Frontend · Interactive Game · Jun 2026": "JavaScript / 前端 · 互动游戏 · 2026年6月",
 
     // detail links
     "PLAY GAME ↗": "开始游戏 ↗",
     "Play Game ↗": "开始游戏 ↗",
-    "In Progress": "进行中",
+    "View on GitHub ↗": "查看 GitHub 仓库 ↗",
 
     // detail bullets — Hand Firework
     "01. REAL-TIME INTERACTIVE VISUAL SYSTEM": "01. 实时互动视觉系统",
@@ -258,12 +264,8 @@ window.I18N = {
       "独立从零搭建完整的 Shopify 电商站点，包括店铺搭建、产品页设计、主题定制与端到端购买流程，并制定 UI 规范以确保跨断点的一致视觉表现。",
     "Developed two custom booking calendars with intractive booking system, image previews and direct product links using Liquid and JavaScript.":
       "使用 Liquid 与 JavaScript 开发了两个自定义预约日历，配备互动预约系统、图片预览与产品直达链接。",
-    "Rebuilt information architecture and service entry flow, reducing the booking journey from 5 steps to 2, applying conversion thinking and UX logic to measurably improve user behavior.":
-      "重构信息架构与服务入口流程，将预约流程从 5 步缩短至 2 步，运用转化思维与 UX 逻辑，切实改善用户行为。",
     "Implemented tag-based access control to display different page layouts and content to different customer groups. Restructured website content and information architecture with SEO foundations to improve organic visibility.":
       "实现基于标签的访问控制，为不同客户群展示不同的页面布局与内容。基于 SEO 基础重构网站内容与信息架构，提升自然搜索可见度。",
-    "Built complete visual identity system: typography, color palette, layout rules, and UI guidelines ensuring consistent brand expression across all touchpoints.":
-      "构建完整的视觉识别系统：字体、色彩、布局规则与 UI 规范，确保品牌在所有触点上的一致表达。",
 
     // detail bullets — TreeHouse
     "A rapid test assignment completed in full within 72 hours — from initial concept design through parametric digital modelling (Grasshopper / Rhino), 3D-printed model assembly, and final video production.":
@@ -278,6 +280,14 @@ window.I18N = {
     // detail bullets — Swedish Match
     "A browser-based matching game built as a playful frontend experiment.":
       "一款基于浏览器的配对游戏，作为一次充满趣味的前端实验。",
+
+    // detail bullets — Health Tracker
+    "Built a personal health-tracking PWA supporting daily workout logging (strength / cardio), meal and nutrition tracking with automatic calculation, and weight and body-composition tracking.":
+      "独立开发个人健康管理 PWA，支持每日训练打卡（举铁 / 有氧）、餐食营养记录与自动计算，以及体重体感追踪。",
+    "Synced data in real time to the cloud via the Google Sheets API, using Google Apps Script as a lightweight serverless backend.":
+      "通过 Google Sheets API 将数据实时同步至云端，以 Google Apps Script 作为轻量级无服务器后端。",
+    "Implemented automatic daily reset at midnight, localStorage persistence, and full offline support through a Service Worker, with continuous deployment via GitHub Actions.":
+      "实现每日零点自动重置、localStorage 本地持久化，并通过 Service Worker 支持完整离线使用，配合 GitHub Actions 实现持续部署。",
 
     // experience — roles
     "Web & Brand Designer": "网页与品牌设计师",
